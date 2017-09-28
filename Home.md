@@ -1,4 +1,3 @@
-# How to use this Wiki?
 ## TODO
 * 앞으로 해야할 것들을 적어둡니다
 ## 오늘은 무얼했나?
